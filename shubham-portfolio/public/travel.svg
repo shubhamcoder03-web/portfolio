@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240">
+  <rect width="440" height="240" rx="18" fill="#4f46e5"/>
+  <rect x="25" y="25" width="390" height="32" rx="10" fill="#fff" opacity=".2"/>
+  <rect x="25" y="75" width="185" height="140" rx="14" fill="#fff" opacity=".2"/>
+  <rect x="230" y="75" width="185" height="140" rx="14" fill="#fff" opacity=".2"/>
+  <path d="M75 151l76-24-28-28 13-8 46 29 32-10 9 8-35 20-14 39-11 2 3-34-51 17z" fill="#fff"/>
+  <circle cx="322" cy="144" r="43" fill="none" stroke="#fff" stroke-width="8"/>
+  <path d="M279 144h86M322 101c-18 20-18 66 0 86M322 101c18 20 18 66 0 86" fill="none" stroke="#fff" stroke-width="5"/>
+  <text x="220" y="231" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="bold">TOUR &amp; TRAVELS</text>
+</svg>

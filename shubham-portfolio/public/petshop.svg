@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240">
+  <rect width="440" height="240" rx="18" fill="#2563eb"/>
+  <rect x="25" y="25" width="390" height="32" rx="10" fill="#fff" opacity=".2"/>
+  <rect x="25" y="75" width="185" height="140" rx="14" fill="#fff" opacity=".2"/>
+  <rect x="230" y="75" width="185" height="140" rx="14" fill="#fff" opacity=".2"/>
+  <text x="117" y="151" text-anchor="middle" font-size="58" fill="#fff">♥</text>
+  <text x="322" y="151" text-anchor="middle" font-size="58" fill="#fff">🐾</text>
+  <text x="220" y="231" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="bold">PET SHOP</text>
+</svg>
